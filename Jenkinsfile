@@ -23,8 +23,8 @@ pipeline {
             steps {
                 echo 'Setting up Python environment...'
                 bat '''
-                    python --version
-                    python -m pip install --upgrade pip
+                    "C:\\Users\\pavan\\AppData\\Local\\Programs\\Python\\Python314\\python.exe" --version
+                    "C:\\Users\\pavan\\AppData\\Local\\Programs\\Python\\Python314\\python.exe" -m pip install --upgrade pip
                 '''
             }
         }
@@ -33,7 +33,7 @@ pipeline {
             steps {
                 echo 'Running application...'
                 bat '''
-                    python tm1.py
+                    "C:\\Users\\pavan\\AppData\\Local\\Programs\\Python\\Python314\\python.exe" tm1.py
                 '''
             }
         }
