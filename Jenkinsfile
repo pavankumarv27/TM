@@ -22,7 +22,7 @@ pipeline {
         stage('Setup') {
             steps {
                 echo 'Setting up Python environment...'
-                sh '''
+                bat '''
                     python --version
                     python -m pip install --upgrade pip
                 '''
@@ -32,7 +32,7 @@ pipeline {
         stage('Run Application') {
             steps {
                 echo 'Running application...'
-                sh '''
+                bat '''
                     python tm1.py
                 '''
             }
