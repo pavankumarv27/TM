@@ -11,7 +11,11 @@ pipeline {
         stage('Checkout') {
             steps {
                 echo 'Checking out source code...'
-                checkout scm
+                checkout([
+                    $class: 'GitSCM',
+                    branches: [[name: '*/main']],
+                    userRemoteConfigs: [[url: scm.userRemoteConfigs[0].url]]
+                ])
             }
         }
 
